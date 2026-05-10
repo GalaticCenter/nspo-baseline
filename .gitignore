@@ -1,0 +1,27 @@
+# Data and models (downloaded by setup.sh)
+data/
+models/
+results/
+
+# Cache
+__pycache__/
+*.pyc
+.cache/
+.huggingface/
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+wandb/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
